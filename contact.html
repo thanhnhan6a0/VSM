@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vietnam Signature Media (VSM) - Liên Hệ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Liên hệ với Vietnam Signature Media (VSM) - Agency truyền thông & sáng tạo. Đặt lịch tư vấn và chia sẻ brief dự án của bạn." />
+  <style>
+    /* Import Google Fonts for modern typography */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      /* Modern Color Palette - Darker Green Theme for VSM */
+      --primary: #0f5132;
+      --primary-dark: #0a3622;
+      --primary-light: #059669;
+      --secondary: #f59e0b;
+      --secondary-dark: #d97706;
+      --accent: #06b6d4;
+
+      /* Neutral Colors */
+      --gray-50: #f9fafb;
+      --gray-100: #f3f4f6;
+      --gray-200: #e5e7eb;
+      --gray-300: #d1d5db;
+      --gray-400: #9ca3af;
+      --gray-500: #6b7280;
+      --gray-600: #4b5563;
+      --gray-700: #374151;
+      --gray-800: #1f2937;
+      --gray-900: #111827;
+      --gray-950: #030712;
+
+      /* Background Colors */
+      --bg-primary: #ffffff;
+      --bg-secondary: #f8fafc;
+      --bg-tertiary: #f1f5f9;
+
+      /* Text Colors */
+      --text-primary: var(--gray-900);
+      --text-secondary: var(--gray-600);
+      --text-muted: var(--gray-500);
+      --text-light: var(--gray-400);
+
+      /* Legacy colors for backward compatibility */
+      --green: var(--primary);
+      --green-dark: var(--primary-dark);
+      --gold: var(--secondary);
+
+      /* Spacing System */
+      --space-xs: 0.25rem;    /* 4px */
+      --space-sm: 0.5rem;     /* 8px */
+      --space-md: 1rem;       /* 16px */
+      --space-lg: 1.5rem;     /* 24px */
+      --space-xl: 2rem;       /* 32px */
+      --space-2xl: 3rem;      /* 48px */
+      --space-3xl: 4rem;      /* 64px */
+      --space-4xl: 6rem;      /* 96px */
+
+      /* Layout */
+      --max-width: 1200px;
+      --container-padding: var(--space-xl);
+
+      /* Border Radius */
+      --radius-sm: 0.375rem;  /* 6px */
+      --radius-md: 0.5rem;    /* 8px */
+      --radius-lg: 0.75rem;   /* 12px */
+      --radius-xl: 1rem;      /* 16px */
+      --radius-2xl: 1.5rem;   /* 24px */
+
+      /* Shadows */
+      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+      --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+
+      /* Transitions */
+      --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+      --transition-normal: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+      --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--text-primary);
+      background: var(--bg-primary);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color var(--transition-fast);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 var(--container-padding);
+    }
+
+    /* HEADER */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-sm);
+      transition: all var(--transition-normal);
+    }
+
+    header:hover {
+      background: rgba(255, 255, 255, 0.98);
+      box-shadow: var(--shadow-md);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .logo-mark {
+      width: 180px;
+      height: 50px;
+      background-color: transparent;
+      overflow: hidden;
+      background-image: url("Photo/logo.png");
+      background-size: contain;
+      background-position: left center;
+      background-repeat: no-repeat;
+      display: block;
+    }
+
+    /* Hamburger Menu Button - Always visible */
+    .menu-toggle {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: var(--space-md);
+      border-radius: var(--radius-md);
+      z-index: 1001;
+      flex-shrink: 0;
+      transition: all var(--transition-fast);
+    }
+
+    .menu-toggle:hover {
+      background: var(--gray-100);
+    }
+
+    .menu-toggle span {
+      width: 24px;
+      height: 2px;
+      background: var(--text-primary);
+      transition: all var(--transition-normal);
+      border-radius: 1px;
+      position: relative;
+    }
+    .menu-toggle.active span:nth-child(1) {
+      transform: rotate(45deg) translate(8px, 8px);
+    }
+    .menu-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+    .menu-toggle.active span:nth-child(3) {
+      transform: rotate(-45deg) translate(8px, -8px);
+    }
+
+    /* Sidebar Menu */
+    .sidebar-menu {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 380px;
+      max-width: 90vw;
+      height: 100vh;
+      background: var(--gray-950);
+      color: #fff;
+      z-index: 1000;
+      transition: right var(--transition-slow) cubic-bezier(0.4, 0, 0.2, 1);
+      overflow-y: auto;
+      box-shadow: var(--shadow-xl);
+      backdrop-filter: blur(20px);
+      border-left: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .sidebar-menu.active {
+      right: 0;
+    }
+    .sidebar-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+      z-index: 999;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+    }
+    .sidebar-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .sidebar-header {
+      padding: 30px 30px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .sidebar-logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+    }
+    .sidebar-logo-icon {
+      width: 60px;
+      height: 60px;
+      background-image: url("Photo/logo.png");
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      filter: brightness(0) invert(1);
+    }
+    .sidebar-logo-text {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-align: center;
+    }
+    .sidebar-logo-subtitle {
+      font-size: 12px;
+      opacity: 0.8;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    .sidebar-close {
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 28px;
+      cursor: pointer;
+      padding: 0;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.2s ease;
+      position: absolute;
+      top: 20px;
+      right: 20px;
+    }
+    .sidebar-close:hover {
+      opacity: 0.7;
+    }
+
+    .sidebar-content {
+      padding: 30px;
+    }
+    .sidebar-nav {
+      margin-bottom: 40px;
+    }
+    .sidebar-nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .sidebar-nav li {
+      margin: 0;
+    }
+    .sidebar-nav a {
+      display: block;
+      padding: var(--space-lg) 0;
+      color: var(--gray-300);
+      font-size: 1rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all var(--transition-fast);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sidebar-nav a:hover {
+      color: var(--primary-light);
+      background: rgba(255, 255, 255, 0.05);
+      padding-left: var(--space-md);
+      transform: translateX(var(--space-sm));
+    }
+
+    .sidebar-nav a.active {
+      color: white;
+      background: linear-gradient(90deg, var(--secondary), var(--primary));
+      padding-left: var(--space-md);
+    }
+
+    .sidebar-section {
+      margin-bottom: 40px;
+    }
+    .sidebar-section-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    .sidebar-section-subtitle {
+      font-size: 14px;
+      opacity: 0.8;
+      margin-bottom: 24px;
+    }
+    .sidebar-contact-grid {
+      display: grid;
+      gap: 20px;
+    }
+    .sidebar-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .sidebar-contact-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--green);
+    }
+    .sidebar-contact-info {
+      flex: 1;
+    }
+    .sidebar-contact-label {
+      font-size: 13px;
+      opacity: 0.7;
+      margin-bottom: 4px;
+    }
+    .sidebar-contact-value {
+      font-size: 15px;
+      font-weight: 500;
+      color: #fff;
+    }
+
+    .btn {
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.4);
+      padding: 8px 18px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #fff;
+      background: transparent;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #111;
+      border-color: var(--gold);
+    }
+    .btn-primary:hover {
+      background: #e0b781;
+      border-color: #e0b781;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    /* PAGE HEADER */
+    .page-header {
+      position: relative;
+      color: #fff;
+      padding: 120px 0 80px;
+      background:
+        linear-gradient(120deg, rgba(0,0,0,0.75), rgba(0,0,0,0.3)),
+        url("Photo/z7332294925345_748f6b3ed5670a3fd8032892fbd8ee1d.jpg")
+        center/cover no-repeat;
+    }
+    .page-header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 10% 0%, rgba(0,104,55,0.55), transparent 55%);
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+    .page-header-inner {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+    .page-header-title {
+      font-size: clamp(32px, 4vw, 44px);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      letter-spacing: 0.03em;
+    }
+    .page-header-title span {
+      color: var(--gold);
+    }
+    .page-header-subtitle {
+      font-size: 16px;
+      color: rgba(255,255,255,0.8);
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    /* GENERIC SECTIONS */
+    section {
+      padding: 80px 0;
+    }
+    .section-header {
+      max-width: 720px;
+      margin: 0 auto 40px;
+      text-align: center;
+    }
+    .eyebrow {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--green);
+      margin-bottom: 6px;
+    }
+    .section-title {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+    .section-lead {
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    /* CONTACT */
+    .contact {
+      background: #0b1410;
+      color: #fff;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 40px;
+      align-items: start;
+    }
+    .contact h3 {
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+    .contact p {
+      font-size: 16px;
+      color: rgba(255,255,255,0.78);
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+    .contact-info {
+      display: grid;
+      gap: 16px;
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .contact-info-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--gold);
+    }
+    .contact-info-content {
+      flex: 1;
+    }
+    .contact-info-label {
+      font-size: 13px;
+      opacity: 0.7;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .contact-info-value {
+      font-size: 16px;
+      font-weight: 500;
+      color: #fff;
+    }
+    .contact-form {
+      background: rgba(0,0,0,0.45);
+      border-radius: 18px;
+      padding: 24px 24px 26px;
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.5);
+    }
+    .field {
+      margin-bottom: 16px;
+    }
+    .field label {
+      font-size: 14px;
+      display: block;
+      margin-bottom: 6px;
+      color: rgba(255,255,255,0.9);
+      font-weight: 500;
+    }
+    .field input,
+    .field textarea {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.25);
+      background: rgba(0,0,0,0.4);
+      padding: 12px 14px;
+      font-size: 15px;
+      color: #fff;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+    .field input:focus,
+    .field textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px rgba(202, 162, 114, 0.2);
+    }
+    .field textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: rgba(255,255,255,0.45);
+    }
+    .contact-note {
+      font-size: 12px;
+      color: rgba(255,255,255,0.6);
+      margin-top: 12px;
+      text-align: center;
+    }
+    .btn-full {
+      width: 100%;
+      justify-content: center;
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #111;
+      padding: 14px 20px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .btn-full:hover {
+      background: #e0b781;
+      border-color: #e0b781;
+      transform: translateY(-1px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    }
+
+    /* OFFICE HOURS */
+    .office-hours {
+      background: var(--bg-light);
+    }
+    .hours-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+    .hours-card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 24px 20px;
+      text-align: center;
+      border: 1px solid rgba(0,0,0,0.04);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    }
+    .hours-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--green);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      margin: 0 auto 16px;
+    }
+    .hours-card h4 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+    .hours-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #050807;
+      color: rgba(255,255,255,0.7);
+      padding: 18px 0;
+      font-size: 12px;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .page-header {
+        padding: 100px 0 60px;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .header-inner {
+        height: 70px;
+      }
+      .logo-mark {
+        width: 140px;
+        height: 40px;
+      }
+      .sidebar-menu {
+        width: 100%;
+        max-width: 100vw;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-inner">
+      <div class="logo">
+        <a href="index.html"><div class="logo-mark"></div></a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Sidebar Overlay -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Sidebar Menu -->
+  <div class="sidebar-menu" id="sidebarMenu">
+    <div class="sidebar-header">
+      <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">×</button>
+      <div class="sidebar-logo">
+        <div class="sidebar-logo-icon"></div>
+        <div class="sidebar-logo-text">VIETNAM SIGNATURE MEDIA</div>
+        <div class="sidebar-logo-subtitle">Creative & Media Agency</div>
+      </div>
+    </div>
+
+    <div class="sidebar-content">
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="about.html">Về chúng tôi</a></li>
+          <li><a href="services.html">Dịch vụ</a></li>
+          <li><a href="portfolio.html">Dự án</a></li>
+          <li><a href="contact.html" class="active">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-section">
+        <h2 class="sidebar-section-title">Thông tin liên hệ</h2>
+        <p class="sidebar-section-subtitle">Chúng tôi luôn sẵn sàng hỗ trợ</p>
+
+        <div class="sidebar-contact-grid">
+          <div class="sidebar-contact-item">
+            <div class="sidebar-contact-icon">🕐</div>
+            <div class="sidebar-contact-info">
+              <div class="sidebar-contact-label">Thời gian</div>
+              <div class="sidebar-contact-value">8AM - 6PM</div>
+            </div>
+          </div>
+          <div class="sidebar-contact-item">
+            <div class="sidebar-contact-icon">📍</div>
+            <div class="sidebar-contact-info">
+              <div class="sidebar-contact-label">Địa chỉ</div>
+              <div class="sidebar-contact-value">Số 4 D2 ngõ 46 Trần Kim Xuyến, Yên Hoà, Cầu Giấy, Hà Nội</div>
+            </div>
+          </div>
+          <div class="sidebar-contact-item">
+            <div class="sidebar-contact-icon">📞</div>
+            <div class="sidebar-contact-info">
+              <div class="sidebar-contact-label">Điện thoại</div>
+              <div class="sidebar-contact-value"><a href="tel:0989993722" style="color: inherit; text-decoration: none;">098.999.37.22</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container page-header-inner">
+      <h1 class="page-header-title">Liên Hệ <span>Với Chúng Tôi</span></h1>
+      <p class="page-header-subtitle">
+        Chia sẻ brief của bạn và để VSM lo phần còn lại. Chúng tôi luôn sẵn sàng
+        lắng nghe và đề xuất giải pháp phù hợp nhất cho thương hiệu của bạn.
+      </p>
+    </div>
+  </section>
+
+  <!-- OFFICE HOURS -->
+  <section class="office-hours">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Thời gian làm việc</div>
+        <h2 class="section-title">Luôn sẵn sàng hỗ trợ bạn</h2>
+        <p class="section-lead">
+          Đội ngũ VSM luôn sẵn sàng lắng nghe và tư vấn cho bạn vào bất kỳ thời điểm nào
+          trong giờ hành chính.
+        </p>
+      </div>
+
+      <div class="hours-grid">
+        <div class="hours-card">
+          <div class="hours-icon">📞</div>
+          <h4>Gọi điện trực tiếp</h4>
+          <p>Liên hệ hotline để được tư vấn nhanh nhất về các giải pháp truyền thông.</p>
+        </div>
+
+        <div class="hours-card">
+          <div class="hours-icon">💬</div>
+          <h4>Gửi email brief</h4>
+          <p>Chi tiết brief qua email để chúng tôi có thể chuẩn bị proposal chuyên sâu.</p>
+        </div>
+
+        <div class="hours-card">
+          <div class="hours-icon">🏢</div>
+          <h4>Thăm văn phòng</h4>
+          <p>Đặt lịch gặp mặt trực tiếp tại văn phòng VSM để trao đổi chi tiết hơn.</p>
+        </div>
+
+        <div class="hours-card">
+          <div class="hours-icon">⚡</div>
+          <h4>Phản hồi nhanh</h4>
+          <p>Chúng tôi cam kết phản hồi trong vòng 24 giờ kể từ khi nhận được thông tin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <div class="eyebrow">Liên hệ</div>
+          <h3>Chia sẻ brief của bạn, phần còn lại để VSM lo.</h3>
+          <p>
+            Hãy để lại thông tin, đội ngũ VSM sẽ liên hệ trong vòng 24 giờ để cùng bạn phác thảo
+            chiến dịch truyền thông tiếp theo. Chúng tôi cam kết bảo mật thông tin và luôn tôn trọng
+            ý tưởng của khách hàng.
+          </p>
+
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📍</div>
+              <div class="contact-info-content">
+                <div class="contact-info-label">Địa chỉ</div>
+                <div class="contact-info-value">Số 4 D2 ngõ 46 Trần Kim Xuyến, Phường Yên Hòa, Cầu Giấy, Hà Nội</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📞</div>
+              <div class="contact-info-content">
+                <div class="contact-info-label">Điện thoại</div>
+                <div class="contact-info-value"><a href="tel:0989993722" style="color: inherit; text-decoration: none;">098.999.37.22</a></div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📧</div>
+              <div class="contact-info-content">
+                <div class="contact-info-label">Email</div>
+                <div class="contact-info-value">infor.vsg@gmail.com</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">🕐</div>
+              <div class="contact-info-content">
+                <div class="contact-info-label">Thời gian làm việc</div>
+                <div class="contact-info-value">Thứ 2 - Thứ 6: 8:00 - 18:00<br>Thứ 7: 8:00 - 12:00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <div class="field">
+            <label for="name">Họ và tên *</label>
+            <input id="name" type="text" placeholder="Nguyễn Văn A" required />
+          </div>
+
+          <div class="field">
+            <label for="company">Công ty / Thương hiệu *</label>
+            <input id="company" type="text" placeholder="Tên công ty / dự án" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email *</label>
+            <input id="email" type="email" placeholder="email@company.com" required />
+          </div>
+
+          <div class="field">
+            <label for="phone">Số điện thoại</label>
+            <input id="phone" type="tel" placeholder="098 xxx xxxx" />
+          </div>
+
+          <div class="field">
+            <label for="service">Dịch vụ quan tâm</label>
+            <select id="service" style="width: 100%; border-radius: 10px; border: 1px solid rgba(255,255,255,0.25); background: rgba(0,0,0,0.4); padding: 12px 14px; font-size: 15px; color: #fff; outline: none;">
+              <option value="">Chọn dịch vụ</option>
+              <option value="branding">Chiến lược thương hiệu</option>
+              <option value="content">Sản xuất nội dung</option>
+              <option value="digital">Digital Marketing</option>
+              <option value="event">Sự kiện & Activation</option>
+              <option value="other">Khác</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Nhu cầu truyền thông *</label>
+            <textarea id="message" placeholder="Mô tả ngắn về mục tiêu, đối tượng, ngân sách và kỳ vọng của bạn..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-full">Gửi thông tin</button>
+          <div class="contact-note">
+            * Thông tin bắt buộc. VSM cam kết bảo mật 100% thông tin khách hàng.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2025 Vietnam Signature Media (VSM). All rights reserved.</span>
+      <span>Designed with inspiration from Vietnam Signature Group.</span>
+    </div>
+  </footer>
+
+  <script>
+    // Sidebar Menu functionality
+    const menuToggle = document.getElementById('menuToggle');
+    const sidebarMenu = document.getElementById('sidebarMenu');
+    const sidebarOverlay = document.getElementById('sidebarOverlay');
+    const sidebarClose = document.getElementById('sidebarClose');
+
+    function openSidebar() {
+      menuToggle.classList.add('active');
+      sidebarMenu.classList.add('active');
+      sidebarOverlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeSidebar() {
+      menuToggle.classList.remove('active');
+      sidebarMenu.classList.remove('active');
+      sidebarOverlay.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    if (menuToggle && sidebarMenu) {
+      // Open sidebar when clicking hamburger menu
+      menuToggle.addEventListener('click', function(e) {
+        e.stopPropagation();
+        if (sidebarMenu.classList.contains('active')) {
+          closeSidebar();
+        } else {
+          openSidebar();
+        }
+      });
+
+      // Close sidebar when clicking close button
+      if (sidebarClose) {
+        sidebarClose.addEventListener('click', closeSidebar);
+      }
+
+      // Close sidebar when clicking overlay
+      sidebarOverlay.addEventListener('click', closeSidebar);
+
+      // Close sidebar when clicking on a link
+      const sidebarLinks = sidebarMenu.querySelectorAll('a');
+      sidebarLinks.forEach(link => {
+        link.addEventListener('click', function() {
+          closeSidebar();
+        });
+      });
+
+      // Close sidebar on ESC key
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && sidebarMenu.classList.contains('active')) {
+          closeSidebar();
+        }
+      });
+    }
+
+    // Form validation and submission
+    const contactForm = document.querySelector('.contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        // Basic form validation
+        const requiredFields = contactForm.querySelectorAll('[required]');
+        let isValid = true;
+
+        requiredFields.forEach(field => {
+          if (!field.value.trim()) {
+            field.style.borderColor = '#ff6b6b';
+            isValid = false;
+          } else {
+            field.style.borderColor = 'rgba(255,255,255,0.25)';
+          }
+        });
+
+        if (isValid) {
+          // Here you would typically send the form data to your backend
+          alert('Cảm ơn bạn đã liên hệ! VSM sẽ phản hồi trong vòng 24 giờ.');
+          contactForm.reset();
+        } else {
+          alert('Vui lòng điền đầy đủ thông tin bắt buộc.');
+        }
+      });
+    }
+
+    // Update active menu item based on current page
+    const currentPage = window.location.pathname.split('/').pop() || 'contact.html';
+    if (sidebarMenu) {
+      const sidebarLinks = sidebarMenu.querySelectorAll('a');
+      sidebarLinks.forEach(link => {
+        link.classList.remove('active');
+        const linkHref = link.getAttribute('href');
+        if (linkHref === currentPage) {
+          link.classList.add('active');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
